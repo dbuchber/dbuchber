@@ -1,6 +1,6 @@
 ## Hi there, I'm Daniel 👋
 
-📍**Vienna ↔ Steyr** | 👨‍🎓**BSc Business Informatics, now MSc Digital Economy @ WU Vienna** | 📊**Data Science & Production Management** | 💼**Junior SAP Logistics Consultant**
+📍**Vienna ↔ Steyr** | 👨‍🎓**BSc Business Informatics, now MSc Digital Economy @ WU Vienna** | 📊**Data Science & Production Management** | 💼**Legal AI Engineer @ Freshfields**
 
 ![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai)
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic)
@@ -25,7 +25,8 @@
 
 ## What I'm working on
 - 🎓 **Bachelor Thesis (completed):** Reducing Hallucinations in LLM-Based Question Answering through Hybrid Multi-Agent Knowledge Graph Traversal
-- 🧩 **SAP Consulting:** Materials Management (MM) & Production Planning (PP)
+- ⚖️ **Legal AI Engineer @ Freshfields:** building AI systems for legal work
+- 🧩 **Previously SAP Consulting (INFORMATICS):** Materials Management (MM) & Production Planning (PP)
 - 🏠 **HomeAssistant + Selfhosting:** automations, Docker services, networking experiments
 - 🤖 **Local LLMs:** running models locally, testing workflows and tooling
 - 📚 Learning: graph databases / SPARQL / (Graph)RAG / evaluation / data engineering
@@ -51,4 +52,4 @@
 > “The more you know, the more you know you don't know.” — Aristotle  
 
 ---
-<small>Last updated: <2026-01-30></small>
+<small>Last updated: <2026-12-19></small>
