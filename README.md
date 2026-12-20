@@ -1,6 +1,6 @@
 ## Hi there, I'm Daniel 👋
 
-📍**Vienna ↔ Steyr** | 👨‍🎓**BSc Business Informatics, now MSc Digital Economy @ WU Vienna** | 📊**Data Science & Production Management** | 💼**Legal AI Engineer @ Freshfields**
+📍**Vienna ↔ Steyr** | 👨‍🎓**BSc Business Informatics, now MSc Digital Economy @ WU Vienna** | ⚖️**Legal AI & LLM Systems** | 💼**Legal AI Engineer @ Freshfields Lab**
 
 ![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai)
 ![Claude](https://img.shields.io/badge/-Claude-000000?style=flat-square&logo=anthropic)
@@ -25,31 +25,31 @@
 
 ## What I'm working on
 - 🎓 **Bachelor Thesis (completed):** Reducing Hallucinations in LLM-Based Question Answering through Hybrid Multi-Agent Knowledge Graph Traversal
-- ⚖️ **Legal AI Engineer @ Freshfields:** building AI systems for legal work
+- ⚖️ **Legal AI Engineer @ Freshfields Lab:** building AI systems for legal work
 - 🧩 **Previously SAP Consulting (INFORMATICS):** Materials Management (MM) & Production Planning (PP)
 - 🏠 **HomeAssistant + Selfhosting:** automations, Docker services, networking experiments
 - 🤖 **Local LLMs:** running models locally, testing workflows and tooling
 - 📚 Learning: graph databases / SPARQL / (Graph)RAG / evaluation / data engineering
 
 ## Interests
+- Legal AI: grounded, citable LLM systems for long legal documents
 - Knowledge Graphs, Graph ML, Semantic Search
 - LLM systems (RAG, tool use, evaluation)
 - Agentic Engineering
-- Production & supply chain processes
-- ERP / SAP S/4HANA (MM, PP)
+- Production & supply chain processes, ERP / SAP S/4HANA (MM, PP) — from my previous role
 - HomeAssistant
 
 ## Tech Stack
 - **Languages:** ABAP, C, Python, SQL, Java
 - **Data/ML:** pandas, scikit-learn, PyTorch (basic), LangChain / LlamaIndex
 - **Knowledge Graphs:** Neo4j, RDF/OWL, SPARQL
-- **ERP:** SAP MM, SAP PP, SAP S/4HANA
+- **ERP (previous role):** SAP MM, SAP PP, SAP S/4HANA
 - **Infra:** Docker, Linux, self-hosting, basic networking
-- **Tools:** Git, CI/CD,
+- **Tools:** Git, CI/CD
 
 
 ### Quote Corner
 > “The more you know, the more you know you don't know.” — Aristotle  
 
 ---
-<small>Last updated: <2026-12-19></small>
+<small>Last updated: <2026-12-20></small>
