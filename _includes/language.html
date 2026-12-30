@@ -1,0 +1,11 @@
+{% if page.translation %}
+<span class="language" role="group" aria-label="{% if de %}Sprache{% else %}Language{% endif %}">
+  {% if de %}
+    <a class="switch" href="{{ page.translation }}" hreflang="en" lang="en" aria-label="English">EN</a>
+    <strong lang="de" aria-current="true">DE</strong>
+  {% else %}
+    <strong lang="en" aria-current="true">EN</strong>
+    <a class="switch" href="{{ page.translation }}" hreflang="de" lang="de" aria-label="Deutsch">DE</a>
+  {% endif %}
+</span>
+{% endif %}

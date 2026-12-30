@@ -1,0 +1,14 @@
+---
+layout: blog
+---
+<article>
+  {% if page.lang == 'de' %}
+    {% if page.topic == 'research' %}<a class="label" href="/de/notes/">← Forschungsnotizen</a>{% else %}<a class="label" href="/de/blog/">← Blog</a>{% endif %}
+  {% else %}
+    {% if page.topic == 'research' %}<a class="label" href="/notes/">← Research Notes</a>{% else %}<a class="label" href="/blog/">← Blog</a>{% endif %}
+  {% endif %}
+  <h1>{{ page.title | escape }}</h1>
+  <div class="meta">Daniel Buchberger · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time> · {{ page.series | escape }}</div>
+  {% if page.cover %}<img class="cover" src="{{ page.cover }}" width="900" height="300" alt="{{ page.cover_alt | escape }}">{% endif %}
+  {{ content }}
+</article>

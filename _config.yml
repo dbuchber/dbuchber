@@ -1,5 +1,13 @@
 title: Daniel Buchberger
-description: SAP Logistics Consultant building LLM systems, Knowledge Graphs and AI workflows.
+description: Independent research and engineering notes on applied AI, knowledge graphs and home automation.
 url: "https://danielbuchberger.at"
 plugins:
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title/

@@ -1,0 +1,36 @@
+.language {
+  display:inline-flex; align-items:center; padding:3px; border-radius:24px;
+  background:#edf2f8; line-height:1; white-space:nowrap;
+}
+.language strong,nav .language .switch {
+  display:grid; place-items:center; min-width:36px; min-height:30px;
+  border-radius:20px; font-size:12px; font-weight:650; color:#305171;
+  text-decoration:none; letter-spacing:.02em;
+}
+.language strong { color:white; background:#075fb9 }
+nav .language .switch:hover { background:white }
+.language a:focus-visible, .diagram:focus-visible { outline:3px solid #0064bd; outline-offset:3px }
+.diagram { min-width:0; display:block; cursor:zoom-in; text-decoration:none; text-align:right }
+.diagram img { display:block; width:100%; height:auto; border-radius:16px }
+.diagram span { display:inline-block; padding:8px 0; font:600 14px/1.3 Arial,sans-serif; color:#005da9 }
+.diagram:hover span { text-decoration:underline }
+.viewer {
+  margin:auto; padding:0; border:none; width:min(1280px,96vw); max-width:none;
+  height:min(90vh,850px); height:min(90dvh,850px); max-height:none;
+  background:white; border-radius:18px; color:#132e4c; overflow:hidden;
+}
+.viewer[open] { display:flex; flex-direction:column }
+.viewer::backdrop { background:#091a31bb }
+body:has(.viewer[open]) { overflow:hidden }
+.viewer header { display:flex; align-items:center; gap:6px; padding:12px }
+.viewer button {
+  border:none; border-radius:18px; color:#005da9; background:#edf4fc;
+  font:600 16px/1.2 Arial,sans-serif; min-width:44px; min-height:44px; cursor:pointer;
+}
+.viewer button:last-child { padding:0 12px; margin-left:auto; font-size:14px }
+.viewer button:disabled { opacity:.45 }
+.viewer .canvas { overflow:auto; overscroll-behavior:contain; flex:1; display:flex; background:#f3f6fa }
+.canvas img { flex:none; margin:auto; max-width:none; height:auto }
+.viewer p { margin:0; padding:12px; text-align:center; font:14px/1.5 Arial,sans-serif }
+@media (hover:hover) and (pointer:fine) { .viewer p { display:none } }
+.diagram span::after { content:"+"; display:inline-block; margin-left:6px; border:1px solid; border-radius:50%; width:15px; line-height:15px; text-align:center }

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" role="img"><title>Eine Feder, zwei elektrische Entsprechungen</title><rect width="900" height="292" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif">
+<text x="32" y="38" text-anchor="start" font-size="15" fill="#455d73" font-weight="700">01   /   FUNKTION</text>
+<text x="337" y="38" text-anchor="start" font-size="15" fill="#455d73" font-weight="700">02   /   KONVENTION</text>
+<text x="636" y="38" text-anchor="start" font-size="15" fill="#455d73" font-weight="700">03   /   ROLLE</text>
+<path d="M32 55 H868" stroke="#cbd7e0" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 131 H61 l7 -15 12 30 12 -30 12 30 12 -30 12 30 12 -30 12 30 7 -15 H190" stroke="#285493" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="186" text-anchor="start" font-size="24" fill="#285493" font-weight="700">Feder</text>
+<text x="36" y="214" text-anchor="start" font-size="18" fill="#455d73" font-weight="400">speichert Energie</text>
+<text x="36" y="241" text-anchor="start" font-size="18" fill="#455d73" font-weight="400">Steifigkeit k</text>
+<path d="M222 169 H263 V109 H314 M263 169 V226 H314 M306 102 L314 109 L306 116 M306 219 L314 226 L306 233" stroke="#51687b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="337" y="105" text-anchor="start" font-size="21" fill="#162b43" font-weight="700">Kraft – Spannung</text>
+<text x="337" y="133" text-anchor="start" font-size="18" fill="#455d73" font-weight="400">Reihenschaltung</text>
+<path d="M544 109 h48 m-7 -7 l7 7 -7 7" stroke="#51687b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="611" y="66" width="257" height="87" rx="7" fill="#e1efef"/>
+<text x="633" y="103" text-anchor="start" font-size="21" fill="#006d67" font-weight="700">Kondensator</text>
+<text x="633" y="132" text-anchor="start" font-size="19" fill="#006d67" font-weight="400">k  ↔  1/C</text>
+<text x="337" y="222" text-anchor="start" font-size="21" fill="#162b43" font-weight="700">Kraft – Strom</text>
+<text x="337" y="250" text-anchor="start" font-size="18" fill="#455d73" font-weight="400">Parallelschaltung</text>
+<path d="M544 226 h48 m-7 -7 l7 7 -7 7" stroke="#51687b" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="611" y="183" width="257" height="87" rx="7" fill="#e1efef"/>
+<text x="633" y="220" text-anchor="start" font-size="21" fill="#006d67" font-weight="700">Spule</text>
+<text x="633" y="249" text-anchor="start" font-size="19" fill="#006d67" font-weight="400">k  ↔  1/L</text>
+<path d="M790 110 h21 m0 -16 v32 m10 -32 v32 m0 -16 h22" stroke="#006d67" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M771 226 h9 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 a8 8 0 0 1 16 0 h14" stroke="#006d67" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

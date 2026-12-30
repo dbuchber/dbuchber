@@ -1,0 +1,31 @@
+---
+layout: "blog"
+lang: "en"
+title: "Hierarchical Semantic Attention"
+description: "How can a model transfer mathematical roles between mechanics and electrical circuits?"
+---
+<a class="label" href="/notes/">Independent research · In progress</a>
+<h1>Hierarchical Semantic Attention</h1>
+<p class="lead">Can a neural network learn a mathematical relationship in mechanics and apply it to an electrical circuit it has never seen in that form?</p>
+<p>My bachelor’s thesis looked at how a knowledge graph can help a language model ground its answers in evidence. In this independent project I ask a related question. How should a model organise what it knows so that it can reuse an idea in a different field?</p>
+<figure><img src="/assets/hsa/analogy.en.svg" width="900" height="292" alt="Matching force to voltage maps spring stiffness to inverse capacitance. Matching force to current gives inverse inductance."><figcaption>A spring stores energy. So do two different electrical components. The choice of state variable determines which one plays the same role in the equation.</figcaption></figure>
+<a href="/blog/spring-and-circuit/">Try the two analogies →</a>
+<h2 id="architecture">How the proposed architecture works</h2>
+<p>A model reads individual facts, such as a sensor measuring current. Local memory could bind the sensor to its feedback loop. A higher level could recognise a shared rule across systems. My proposal is to let those representations feed back into the Transformer while it processes the task.</p>
+<figure class="architecture">
+  <img src="/assets/hsa/in-block.en.svg" width="1080" height="510" alt="Six blocks with exchange in blocks 2 and 4.">
+  <figcaption>In this proposal, blocks 2 and 4 share exchange weights and memory. Memory persists within a task and resets for the next one.</figcaption>
+</figure>
+<figure class="architecture">
+  <img src="/assets/hsa/slot-exchange.en.svg" width="1080" height="510" alt="Facts → local slots → upper slots → local slots → all positions.">
+  <figcaption>Four cross-attention steps connect facts and concepts. First 16 local slots and then four higher-level slots pool information. On the way back, context reaches the query too. Whether the slots learn meaningful concepts remains an open question.</figcaption>
+</figure>
+<p>The longer-term design also includes a reference graph for checking relationships and units. Whether this helps a model keep track of its original goal over many steps is still open.</p>
+<h2 id="notes">Research Notes</h2>
+{% include writing-list.html project='hsa' %}
+<h2 id="sources">Selected reading</h2>
+<ul><li><a href="https://arxiv.org/abs/1810.00825">Lee et al. · Set Transformer</a></li>
+<li><a href="https://arxiv.org/abs/2202.10890">Carreira et al. · Hierarchical Perceiver</a></li>
+<li><a href="https://arxiv.org/abs/2305.12689">Chen &amp; Li · FIT</a></li>
+<li><a href="https://arxiv.org/abs/2402.12138">Hiller et al. · Bi-Directional Cross-Attention Transformers</a></li>
+</ul>

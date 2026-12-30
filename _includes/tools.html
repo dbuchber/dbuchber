@@ -1,0 +1,6 @@
+{% if page.translation %}
+<link rel="alternate" hreflang="en" href="{% if de %}{{ page.translation | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
+<link rel="alternate" hreflang="de" href="{% if de %}{{ page.url | absolute_url }}{% else %}{{ page.translation | absolute_url }}{% endif %}">
+{% endif %}
+<link rel="stylesheet" href="/assets/tools.css">
+<script defer src="/assets/tools.js"></script>

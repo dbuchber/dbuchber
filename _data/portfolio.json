@@ -1,0 +1,689 @@
+{
+  "main_navigation": {
+    "en": "Main navigation",
+    "de": "Hauptnavigation"
+  },
+  "research": {
+    "en": "Research",
+    "de": "Forschung"
+  },
+  "notes": {
+    "en": "Notes",
+    "de": "Notizen"
+  },
+  "projects": {
+    "en": "Projects",
+    "de": "Projekte"
+  },
+  "experience": {
+    "en": "Experience",
+    "de": "Erfahrung"
+  },
+  "thesis": {
+    "en": "Thesis",
+    "de": "Bachelorarbeit"
+  },
+  "contact": {
+    "en": "Contact",
+    "de": "Kontakt"
+  },
+  "portrait_of_daniel_buchberger": {
+    "en": "Portrait of Daniel Buchberger",
+    "de": "Porträt von Daniel Buchberger"
+  },
+  "legal_ai_applied_ai_knowledge": {
+    "en": "Legal AI · Applied AI · Knowledge Graphs · Fullstack Systems",
+    "de": "Legal AI · Angewandte KI · Wissensgraphen · Softwareentwicklung"
+  },
+  "hi_i_m_daniel": {
+    "en": "Hi, I’m Daniel.",
+    "de": "Servus"
+  },
+  "legal_ai_engineer_at_freshfields": {
+    "en": "Legal AI Engineer at Freshfields Lab. Here I document my projects and research interests around legal AI, applied AI, knowledge graphs, fullstack development, networking and enterprise systems.",
+    "de": "Ich arbeite als Legal AI Engineer bei Freshfields Lab und studiere Digital Economy an der WU Wien. Mich beschäftigt vor allem, wie Sprachmodelle zu ihren Antworten kommen und wie sich ihre Aussagen überprüfen lassen."
+  },
+  "austrian_for_there_s_always": {
+    "en": "Austrian for: there’s always a solution."
+  },
+  "view_projects": {
+    "en": "View Projects",
+    "de": "Zu den Projekten"
+  },
+  "research_interests": {
+    "en": "Research Interests",
+    "de": "Forschung"
+  },
+  "location": {
+    "en": "Location",
+    "de": "Standorte"
+  },
+  "vienna_steyr": {
+    "en": "Vienna · Steyr",
+    "de": "Wien · Steyr"
+  },
+  "austria": {
+    "en": "Austria",
+    "de": "Österreich"
+  },
+  "studies": {
+    "en": "Studies",
+    "de": "Studium"
+  },
+  "msc_digital_economy_wu_vienna": {
+    "en": "MSc Digital Economy · WU Vienna",
+    "de": "MSc Digital Economy · WU Wien"
+  },
+  "bsc_business_informatics_completed": {
+    "en": "BSc Business Informatics completed",
+    "de": "BSc Wirtschaftsinformatik · abgeschlossen"
+  },
+  "focus": {
+    "en": "Focus",
+    "de": "Schwerpunkt"
+  },
+  "legal_ai_llm_systems": {
+    "en": "Legal AI & LLM Systems",
+    "de": "Legal AI und Sprachmodelle"
+  },
+  "role": {
+    "en": "Role",
+    "de": "Beruf"
+  },
+  "previously_junior_sap_logistics_consultant": {
+    "en": "previously Junior SAP Logistics Consultant · INFORMATICS",
+    "de": "zuvor Junior SAP Logistics Consultant · INFORMATICS"
+  },
+  "bachelor_thesis": {
+    "en": "Bachelor Thesis",
+    "de": "Bachelorarbeit"
+  },
+  "multi_agent_knowledge_graph_traversal": {
+    "en": "Multi-agent Knowledge Graph traversal as a grounding mechanism for LLM-based question answering — completed with the highest grade (Excellent, 1 on the Austrian scale).",
+    "de": "Wie gut lassen sich die Antworten eines Sprachmodells belegen, wenn mehrere KI-Agenten gemeinsam einen Wissensgraphen durchsuchen? Dieser Frage bin ich in meiner Bachelorarbeit an der WU Wien nachgegangen. Die Arbeit wurde mit Sehr gut (1) beurteilt."
+  },
+  "read_more": {
+    "en": "Read more ↓",
+    "de": "Zur Bachelorarbeit ↓"
+  },
+  "research_interests_alt": {
+    "en": "Research & Interests",
+    "de": "Forschung und Interessen"
+  },
+  "what_i_explore": {
+    "en": "What I explore.",
+    "de": "Was mich beschäftigt"
+  },
+  "topics_i_actively_work_on": {
+    "en": "Topics I actively work on, study or find worth understanding more deeply.",
+    "de": "Wie findet ein Sprachmodell die richtige Stelle in einem Vertrag? Und woran erkennt es, dass zwei Probleme aus ganz unterschiedlichen Fachgebieten denselben Lösungsweg haben?"
+  },
+  "grounded_citable_llm_systems_for": {
+    "en": "Grounded, citable LLM systems for long, structured legal documents — contracts, legislation, briefs — where every claim has to trace back to a page and a clause.",
+    "de": "Wenn ein Sprachmodell eine Frage zu einem Vertrag, Gesetz oder Schriftsatz beantwortet, möchte ich jede Aussage bis zur genauen Textstelle zurückverfolgen können."
+  },
+  "applied_ai_systems": {
+    "en": "Applied AI Systems",
+    "de": "Angewandte KI"
+  },
+  "building_practical_ai_pipelines_and": {
+    "en": "Building practical AI pipelines and agent architectures for real-world automation tasks in enterprise and personal contexts.",
+    "de": "Ich entwickle Software, die mit KI wiederkehrende Aufgaben übernimmt, etwa die Verarbeitung von Rechnungen im Familienbetrieb."
+  },
+  "llm_agents_orchestration": {
+    "en": "LLM Agents & Orchestration",
+    "de": "Wie KI-Agenten zusammenarbeiten"
+  },
+  "multi_agent_systems_tool_use": {
+    "en": "Multi-agent systems, tool use, memory management and reasoning patterns for reliable LLM-based automation.",
+    "de": "Mich interessiert, wie Agenten Aufgaben untereinander aufteilen, Werkzeuge einsetzen und bei längeren Abläufen den Überblick behalten."
+  },
+  "knowledge_graphs": {
+    "en": "Knowledge Graphs",
+    "de": "Wissensgraphen"
+  },
+  "graph_based_knowledge_representation_using": {
+    "en": "Graph-based knowledge representation using RDF, OWL and SPARQL; building and querying structured knowledge bases with Neo4j.",
+    "de": "Mit RDF und OWL beschreibe ich, wie Begriffe zusammenhängen. Für Abfragen nutze ich SPARQL. Mit Neo4j baue ich auch eigene Wissensgraphen auf."
+  },
+  "graphrag_enterprise_knowledge": {
+    "en": "GraphRAG & Enterprise Knowledge",
+    "de": "GraphRAG und Unternehmenswissen"
+  },
+  "combining_retrieval_augmented_generation_with": {
+    "en": "Combining retrieval-augmented generation with knowledge graphs to ground LLMs in structured enterprise data.",
+    "de": "Ich verbinde die Suche in Dokumenten mit Wissensgraphen. So kann ein Sprachmodell auch Beziehungen berücksichtigen, die in den Daten eines Unternehmens hinterlegt sind."
+  },
+  "fullstack_development": {
+    "en": "Fullstack Development",
+    "de": "Fullstack-Entwicklung"
+  },
+  "end_to_end_system_design": {
+    "en": "End-to-end system design spanning backend logic, APIs, workflow automation (n8n) and self-hosted infrastructure.",
+    "de": "Ich entwickle Anwendungen vom Backend bis zur Benutzeroberfläche, binde externe Dienste über APIs an und automatisiere Abläufe mit n8n. Vieles betreibe ich auf eigenen Servern."
+  },
+  "network_technology": {
+    "en": "Network Technology",
+    "de": "Netzwerktechnik"
+  },
+  "telecommunications_network_aware_system_design": {
+    "en": "Telecommunications, network-aware system design and embedded systems — grounded in an engineering education at HTBLA Steyr.",
+    "de": "Seit meiner Ausbildung an der HTBLA Steyr beschäftige ich mich mit Telekommunikation, eingebetteten Systemen und der Frage, wie sich das Netzwerk auf die gesamte Anwendung auswirkt."
+  },
+  "data_science_machine_learning": {
+    "en": "Data Science & Machine Learning",
+    "de": "Data Science und maschinelles Lernen"
+  },
+  "applied_ml_methods_nlp_and": {
+    "en": "Applied ML methods, NLP and statistical analysis with a focus on business informatics and production management contexts.",
+    "de": "Wie lassen sich Texte automatisch auswerten? Wo helfen statistische Verfahren bei der Produktionsplanung? Beides sind Fragen aus meinem Studium der Wirtschaftsinformatik."
+  },
+  "enterprise_process_automation": {
+    "en": "Enterprise Process Automation",
+    "de": "Abläufe in SAP automatisieren"
+  },
+  "automating_sap_based_logistics_and": {
+    "en": "Automating SAP-based logistics and accounting workflows using AI agents, local LLMs and structured integration layers.",
+    "de": "Ich untersuche, welche Aufgaben in der Logistik und Buchhaltung KI-Agenten übernehmen können und wie sich lokale Sprachmodelle an SAP anbinden lassen."
+  },
+  "what_i_ve_built": {
+    "en": "What I’ve built.",
+    "de": "Woran ich arbeite"
+  },
+  "technical_and_academic_artefacts_each": {
+    "en": "Technical and academic artefacts — each a response to a concrete question or problem.",
+    "de": "Hier findest du Projekte aus dem Beruf, dem Studium und meiner Freizeit. Manche sind schon im Einsatz, andere noch in Planung."
+  },
+  "code_editor_on_screen": {
+    "en": "Code editor on screen",
+    "de": "Bildschirm mit Codeeditor"
+  },
+  "photo_by": {
+    "en": "Photo by",
+    "de": "Foto von"
+  },
+  "informatics_prototype": {
+    "en": "INFORMATICS · Prototype",
+    "de": "INFORMATICS · Prototyp"
+  },
+  "ai_agent_invoice_automation": {
+    "en": "AI Agent Invoice Automation",
+    "de": "Rechnungen mit KI-Agenten verarbeiten"
+  },
+  "prototype_for_an_ai_agent": {
+    "en": "Prototype for an AI agent-based automated invoice processing pipeline with direct SAP integration. Demonstrated at the 20th INFORMATICS SAPshots event alongside manufacturing and healthcare use cases.",
+    "de": "Wie kommt eine Rechnung vom PDF bis zur Buchung in SAP? Bei den 20. INFORMATICS SAPshots habe ich dafür einen Prototyp vorgestellt. Auf dem Programm standen auch Anwendungen aus der Fertigung und dem Gesundheitswesen."
+  },
+  "question": {
+    "en": "Question",
+    "de": "Ausgangsfrage"
+  },
+  "how_can_llm_agents_support": {
+    "en": "How can LLM agents support structured invoice processing in enterprise SAP environments with and without human intervention?",
+    "de": "Welche Schritte können KI-Agenten bei der Rechnungsverarbeitung in SAP selbst erledigen? Wann muss jemand die Buchung prüfen?"
+  },
+  "methods": {
+    "en": "Methods",
+    "de": "Vorgehen"
+  },
+  "invoices_are_exactly_the_documents": {
+    "en": "Invoices are exactly the documents an enterprise cannot send to a cloud model, so the question is whether a model running on the company’s own hardware is good enough to do the work. Agents parse the document, derive the posting and write it into SAP through its own API, with the boundary between what the agent completes alone and what a person still has to confirm treated as a design decision rather than a setting.",
+    "de": "Rechnungen enthalten oft Daten, die das Unternehmen nicht verlassen dürfen. Deshalb läuft das Sprachmodell auf der eigenen Hardware. Die Agenten lesen den Beleg aus, bereiten die Buchung vor und übermitteln sie über die SAP-Schnittstelle. Für jeden Schritt lässt sich festlegen, ob jemand die Angaben bestätigen muss."
+  },
+  "outcome": {
+    "en": "Outcome",
+    "de": "Ergebnis"
+  },
+  "built_and_validated_a_proof": {
+    "en": "Built and validated a proof of concept for on-premise LLM and SAP integration as a viable enterprise architecture; presented publicly at SAPshots.",
+    "de": "Mit dem Prototyp konnten wir zeigen, dass sich Rechnungen mit einem lokal betriebenen Sprachmodell direkt in SAP verarbeiten lassen."
+  },
+  "ai_agents": {
+    "en": "AI Agents",
+    "de": "KI-Agenten"
+  },
+  "on_premise_llm": {
+    "en": "On-premise LLM",
+    "de": "Lokales Sprachmodell"
+  },
+  "read_more_alt": {
+    "en": "Read more →",
+    "de": "Weiterlesen →"
+  },
+  "newspaper_printing_press": {
+    "en": "Newspaper printing press",
+    "de": "Zeitungsdruckmaschine"
+  },
+  "apa_wu_data_science_lab": {
+    "en": "APA × WU Data Science Lab · Completed",
+    "de": "APA × WU Data Science Lab · Abgeschlossen"
+  },
+  "interview_detection_search_optimisation": {
+    "en": "Interview Detection & Search Optimisation",
+    "de": "Interviews im APA-Archiv finden"
+  },
+  "developed_with_three_fellow_students": {
+    "en": "Developed with three fellow students — a two-stage AI system that identifies interviews within the APA news database and optimises search relevance. Trained exclusively on secure, private infrastructure.",
+    "de": "Gemeinsam mit drei Studienkollegen habe ich für das Nachrichtenarchiv der APA ein System entwickelt, das Interviews erkennt und die Treffer nach ihrer Relevanz für die Suchanfrage reiht."
+  },
+  "can_a_two_stage_model": {
+    "en": "Can a two-stage model reliably detect interview formats and improve relevance ranking across a large news archive?",
+    "de": "Wie findet man in einem großen Nachrichtenarchiv gezielt Interviews und darunter jene, die zur Suchanfrage am besten passen?"
+  },
+  "an_interview_is_a_format": {
+    "en": "An interview is a format, not a subject — it has to be recognised from structure and turn-taking rather than from what the text is about, which is why detection and ranking are two stages instead of one classifier. The archive cannot leave the newsroom, so every training and evaluation run happened on APA’s own infrastructure rather than on rented compute.",
+    "de": "Ein Interview kann von jedem Thema handeln. Erkennen lässt es sich unter anderem daran, wie sich Fragen und Antworten abwechseln. Deshalb haben wir die Suche in zwei Schritte aufgeteilt. Zuerst erkennt das Modell die Textsorte, danach bewertet es die Relevanz für die Suchanfrage. Trainiert und getestet haben wir ausschließlich auf den Servern der APA."
+  },
+  "two_stage_system_improving_both": {
+    "en": "Two-stage system improving both interview classification accuracy and search result relevance in the APA archive.",
+    "de": "Das System erkannte Interviews zuverlässiger und reihte die passenden Treffer weiter vorne ein."
+  },
+  "machine_learning": {
+    "en": "Machine Learning",
+    "de": "Maschinelles Lernen"
+  },
+  "secure_infrastructure": {
+    "en": "Secure Infrastructure",
+    "de": "Geschützte Infrastruktur"
+  },
+  "view_on_linkedin": {
+    "en": "View on LinkedIn →",
+    "de": "Auf LinkedIn ansehen →"
+  },
+  "minimal_desk_setup": {
+    "en": "Minimal desk setup",
+    "de": "Schlicht eingerichteter Schreibtisch"
+  },
+  "family_business_in_use": {
+    "en": "Family Business · In use",
+    "de": "Familienbetrieb · Im Einsatz"
+  },
+  "paperless_digital_office": {
+    "en": "Paperless Digital Office",
+    "de": "Das papierlose Büro im Familienbetrieb"
+  },
+  "built_a_fully_paperless_office": {
+    "en": "Built a fully paperless office using paperless-ngx, with automated invoice pre-accounting via local LLMs running on Ollama. Document classification and data extraction handled through n8n workflows.",
+    "de": "Bei uns im Familienbetrieb landen die Belege in paperless-ngx. Ein lokal betriebenes Sprachmodell liest die Rechnungen aus und übernimmt die Vorkontierung. Das spart uns jeden Monat mehrere Stunden Arbeit."
+  },
+  "can_local_self_hosted_llms": {
+    "en": "Can local, self-hosted LLMs reliably extract and pre-account structured invoice data without any cloud dependency?",
+    "de": "Wie zuverlässig lassen sich Rechnungen auslesen und vorkontieren, wenn die Belege im Haus bleiben sollen?"
+  },
+  "llm_based_extraction_via_ollama": {
+    "en": "LLM-based extraction via Ollama, n8n workflow orchestration, paperless-ngx document management, Docker-based self-hosting.",
+    "de": "In n8n laufen die einzelnen Schritte zusammen. Der Ablauf ordnet die Dokumente nach Art, schickt Rechnungen zum Auslesen an ein lokales Sprachmodell in Ollama und legt die Belege in paperless-ngx ab. Die Dienste laufen in Docker-Containern."
+  },
+  "less_paper_in_daily_operations": {
+    "en": "Less paper in daily operations; invoice pre-accounting automated via local LLMs, saving multiple hours per month.",
+    "de": "Wir brauchen im Alltag weniger Papier und ersparen uns durch die automatische Vorkontierung mehrere Stunden Arbeit im Monat."
+  },
+  "local_llm": {
+    "en": "Local LLM",
+    "de": "Lokales LLM"
+  },
+  "personal_prototype": {
+    "en": "Personal · Prototype",
+    "de": "Privat · Prototyp"
+  },
+  "document_intelligence_architecture": {
+    "en": "Document Intelligence Architecture",
+    "de": "Ein Assistent für umfangreiche Dokumente"
+  },
+  "an_architecture_concept_for_a": {
+    "en": "An architecture concept for a document assistant used by a few thousand people on long, structured documents — contracts, legislation, briefs. Two problems drive the whole design: keeping cost and latency flat whether a workspace holds five documents or five hundred, and sharing a document set between people and between tools without inventing a second permission model for each. A private concept — not related to my work at Freshfields Lab.",
+    "de": "Wie lässt sich ein Vertrag mit dem Team und mehreren Anwendungen teilen, ohne die Zugriffsrechte jedes Mal neu zu vergeben? Mein Entwurf für mehrere Tausend Nutzer soll auch bei 500 Dokumenten ähnlich schnell und günstig bleiben wie bei fünf. Das Projekt ist privat und unabhängig von meiner Arbeit bei Freshfields Lab entstanden."
+  },
+  "where_do_the_load_bearing": {
+    "en": "Where do the load-bearing decisions in a retrieval system actually sit — and which of them are architecture rather than model choice?",
+    "de": "Welche Probleme löst die Wahl des Sprachmodells und welche muss ich schon beim Aufbau der Suche berücksichtigen?"
+  },
+  "the_workspace_not_the_user": {
+    "en": "The workspace, not the user, as the organising unit, so sharing between people and sharing between tools become the same concept. Permissions held in the same database as the vectors, so the scope filter is a SQL predicate taken from the session and never from user or model input. Vendor abstractions pitched at document structure rather than domain semantics — pitched any higher, the interface becomes one provider’s feature set with the other faked by regex, which is the lock-in the abstraction exists to prevent. Provenance carried through ingestion so a citation resolves to a page and a clause, and a grounding check that marks unsupported claims rather than displaying them as grounded.",
+    "de": "Wer auf einen Arbeitsbereich zugreifen darf, ist in derselben Datenbank hinterlegt wie die Vektoren für die Suche. Die Datenbank prüft die Rechte anhand der angemeldeten Sitzung. Weder eine Eingabe noch das Sprachmodell kann diesen Filter festlegen. Eine gemeinsame Schnittstelle für die Dokumentstruktur erleichtert den Wechsel zwischen Anbietern. Zu jeder Fundstelle bleiben Seite und Klausel erhalten. Aussagen ohne Beleg kennzeichnet der Assistent."
+  },
+  "seven_abstraction_layers_each_earning": {
+    "en": "Seven abstraction layers, each earning its place through a second implementation that is actually run rather than anticipated — an abstraction with one implementation is a guess about the future. Every managed cloud service replaced locally by a container behind the same interface, so application code is identical in the proof of concept and in production. And a cost preview before large batch reviews, on the principle that a system which queues work has to say so before the user commits, not after.",
+    "de": "Für jede der sieben Abstraktionsebenen habe ich zwei Varianten erprobt. Lokal übernimmt jeweils ein Container die Aufgabe des entsprechenden Cloud-Dienstes. Der Anwendungscode bleibt gleich. Wer viele Dokumente auf einmal prüfen lassen möchte, sieht schon vor dem Start, was die Prüfung voraussichtlich kostet."
+  },
+  "hybrid_search": {
+    "en": "Hybrid Search",
+    "de": "Hybride Suche"
+  },
+  "architecture_design": {
+    "en": "Architecture Design",
+    "de": "Systemarchitektur"
+  },
+  "concourse_of_a_modern_railway": {
+    "en": "Concourse of a modern railway station",
+    "de": "Halle eines modernen Bahnhofs"
+  },
+  "a_model_context_protocol_server": {
+    "en": "A Model Context Protocol server for Austrian Railways. It gives Claude and other MCP-capable assistants three tools — station search, journey planning and station boards — so a travel question can be answered against live timetable data instead of a training snapshot. A purely private project — not affiliated with, endorsed by or connected to ÖBB.",
+    "de": "Mit diesem Server können Claude und andere Assistenten über das Model Context Protocol (MCP) aktuelle Zugverbindungen in Österreich abfragen. Das ist ein privates Projekt. Es besteht keine Verbindung zu den ÖBB, die das Projekt auch nicht unterstützen oder empfehlen."
+  },
+  "what_does_an_llm_assistant": {
+    "en": "What does an LLM assistant actually need in order to answer a real travel question, and how much of that fits into a small MCP tool surface?",
+    "de": "Welche Werkzeuge braucht ein Sprachassistent, um eine konkrete Frage zu einer Zugreise zu beantworten?"
+  },
+  "python_mcp_server_integration_against": {
+    "en": "Python MCP server, integration against the ÖBB timetable service, tool design for station search, journey planning and departure boards, handling of real-time connection data.",
+    "de": "Mein Python-Server greift auf die Fahrplanauskunft der ÖBB zu. Über drei Werkzeuge kann der Assistent Bahnhöfe suchen, Verbindungen planen und aktuelle Abfahrten abrufen."
+  },
+  "working_mcp_server_usable_from": {
+    "en": "Working MCP server usable from any MCP-capable assistant for live Austrian rail queries.",
+    "de": "Assistenten mit MCP-Unterstützung können für ihre Antworten auf aktuelle Fahrplandaten zugreifen."
+  },
+  "llm_tooling": {
+    "en": "LLM Tooling",
+    "de": "LLM-Werkzeuge"
+  },
+  "api_integration": {
+    "en": "API Integration",
+    "de": "API-Anbindung"
+  },
+  "a_dark_stone_facade_with": {
+    "en": "A dark stone facade with the line \"Your home can do more than wait for commands\"",
+    "de": "Dunkle Steinfassade mit dem englischen Schriftzug „Dein Zuhause kann mehr, als auf Befehle zu warten“"
+  },
+  "personal_concept": {
+    "en": "Personal · Concept",
+    "de": "Privat · Konzept"
+  },
+  "a_home_that_understands_situations": {
+    "en": "A home that understands situations instead of waiting for commands, and takes the small everyday decisions off your hands. The goal is not more smart home — it is less for you to think about: no setting things in the morning, no checking whether everything is switched off, no app for every part of the house, no rules for you to maintain.",
+    "de": "In der Früh ist schon alles vorbereitet. Beim Hinausgehen muss ich nicht noch einmal durchs Haus gehen und nachsehen, ob alles ausgeschaltet ist. So stelle ich mir ein intelligentes Zuhause vor, das mir im Alltag Arbeit abnimmt."
+  },
+  "can_a_home_be_intelligent": {
+    "en": "Can a home be intelligent without becoming the next interface that demands your attention — and stay privacy-first in its architecture rather than only in its marketing?",
+    "de": "Wie viel kann das Haus selbst erledigen, ohne ständig nachzufragen? Und welche Daten müssen dafür überhaupt das Haus verlassen?"
+  },
+  "an_intelligence_layer_above_existing": {
+    "en": "An intelligence layer above existing home automation, separated from it by a deliberate boundary: the layer forms an intent, the house decides locally what follows from it. A language model proposes; it does not act. Where processing happens is decided per class of data rather than once for the whole product, and the system degrades in stages so that a lost connection costs intelligence, not function. Automation is split into doing, coordinating and anticipating, with cost, reach and safety deciding what may happen without confirmation.",
+    "de": "Das Sprachmodell schlägt vor, was passieren soll. Die Steuerung im Haus entscheidet, ob sie den Vorschlag ausführt. Dabei zählen die Kosten, die möglichen Folgen und die Sicherheit. Für jede Art von Daten ist festgelegt, wo sie verarbeitet werden dürfen. Fällt das Internet aus, funktionieren die grundlegenden Abläufe weiterhin."
+  },
+  "a_worked_concept_covering_the": {
+    "en": "A worked concept covering the context model, the local/remote boundary, and a two-stage concierge — AI for what is digital and clearly ordered, a person where a person is the better answer. Including a room device deliberately built without display, logo or permanent status light, because the technology is meant to disappear rather than announce itself.",
+    "de": "Im Konzept habe ich beschrieben, woran das Haus Alltagssituationen erkennt und welche Aufgaben es vor Ort erledigt. Für klar umrissene digitale Aufträge ist ein KI-Assistent vorgesehen. Wo persönliche Unterstützung sinnvoller ist, übernimmt ein Mensch. Auch das Gerät im Raum soll unauffällig bleiben, ganz ohne Display, Logo oder dauerhaft leuchtende Anzeige."
+  },
+  "home_intelligence": {
+    "en": "Home Intelligence",
+    "de": "Intelligentes Wohnen"
+  },
+  "privacy_first": {
+    "en": "Privacy-first",
+    "de": "Datenschutz"
+  },
+  "local_inference": {
+    "en": "Local Inference",
+    "de": "Lokale Inferenz"
+  },
+  "concept_design": {
+    "en": "Concept Design",
+    "de": "Konzeptentwicklung"
+  },
+  "coming_soon_intelligentliving_fuxiq_at": {
+    "en": "Coming soon · intelligentliving.fuxiq.at",
+    "de": "Demnächst · intelligentliving.fuxiq.at"
+  },
+  "the_everyway_concept_demo_with": {
+    "en": "The EveryWay concept demo, with six route profiles and a step-free alternative around a broken lift",
+    "de": "EveryWay mit sechs Wegeprofilen und einer stufenlosen Alternative bei einem defekten Aufzug"
+  },
+  "a_route_can_work_on": {
+    "en": "A route can work on the map and still be impassable in reality. A single broken lift is not a minor inconvenience — if it is the only step-free access to a station, the route does not get longer, it disappears. EveryWay plans journeys that already know the current state of the infrastructure and reroute around it before somebody is standing in front of the problem.",
+    "de": "Wenn der einzige Lift zum Bahnsteig ausfällt, ist der Weg für manche Menschen versperrt. EveryWay soll schon bei der Reiseplanung prüfen, welche Wege tatsächlich benutzbar sind, und rechtzeitig eine Alternative finden."
+  },
+  "what_does_a_routing_system": {
+    "en": "What does a routing system need to know — about the network’s current state and about the person travelling — before its shortest path is actually a usable path?",
+    "de": "Welche Angaben über eine Person und den aktuellen Zustand des Verkehrsnetzes braucht ein Routenplaner, um einen für sie geeigneten Weg zu finden?"
+  },
+  "six_combinable_need_profiles_step": {
+    "en": "Six combinable need profiles — step-free, vision, hearing, stamina, low-stimulus and simple routes — instead of one accessibility filter; static infrastructure from OpenStreetMap tagging joined with operator real-time disruption feeds and community reports that carry confirmation and expiry; participatory development with self-advocacy organisations, and EN 301 549 from the first line rather than at acceptance testing.",
+    "de": "Wer eine Route plant, kann sechs Kriterien kombinieren. Dazu gehören ein stufenloser Zugang, Unterstützung beim Sehen und Hören, die eigene Ausdauer, eine reizarme Umgebung und eine einfache Wegführung. Die Karte aus OpenStreetMap ergänze ich um aktuelle Störungsmeldungen der Betreiber und Hinweise aus der Community. Solche Hinweise lassen sich bestätigen und laufen nach einer festgelegten Zeit ab. Selbstvertretungsorganisationen und die Norm EN 301 549 sollen von Anfang an in die Entwicklung einfließen."
+  },
+  "a_documented_concept_the_data": {
+    "en": "A documented concept: the data already exists and is openly licensed — the work is in connecting it. Gap analysis against Wheelmap, operator lift-status services and academic OSM routing prototypes shows nobody joins static infrastructure, multi-operator real-time status and community knowledge into one continuous door-to-destination route. Positioned against existing obligations (UN CRPD Art. 9, National Action Plan on Disability 2022–2030, BaFG), with the open points — advisory board, first user research — stated rather than hidden. One building block is already specified in detail: beacon-guided wayfinding for the places where GPS gives up, with the accessibility graph held offline on the device, reports tied to a confirmed beacon so that they carry weight, and the WU Vienna campus as the first pilot area — small enough to survey, public, and mixing indoor and outdoor space.",
+    "de": "Viele Daten sind bereits frei verfügbar. Beim Vergleich von Wheelmap, Auskünften zum Liftbetrieb und Forschungsprototypen auf Basis von OpenStreetMap fehlte mir eine Lösung, die alle Quellen für den gesamten Weg bis zur Zieladresse verbindet. Für Gebäude ohne GPS-Empfang sieht mein Entwurf kleine Funksender (Beacons) und ein offline verfügbares Wegenetz am Smartphone vor. Über die Sender ließen sich Meldungen vor Ort bestätigen. Als erstes Testgebiet ist der Campus der WU Wien vorgesehen. Die Einrichtung eines Beirats und erste Gespräche mit künftigen Nutzern stehen noch aus. Rechtliche Bezugspunkte sind Art. 9 der UN-BRK, der Nationale Aktionsplan Behinderung 2022–2030 und das BaFG."
+  },
+  "accessibility": {
+    "en": "Accessibility",
+    "de": "Barrierefreiheit"
+  },
+  "real_time_data": {
+    "en": "Real-time Data",
+    "de": "Echtzeitdaten"
+  },
+  "participatory_design": {
+    "en": "Participatory Design",
+    "de": "Partizipative Gestaltung"
+  },
+  "visit_the_site": {
+    "en": "Visit the site →",
+    "de": "Zur Website →"
+  },
+  "bachelor_thesis_alt": {
+    "en": "Bachelor Thesis.",
+    "de": "Meine Bachelorarbeit"
+  },
+  "multi_agent_knowledge_graph_traversal_alt": {
+    "en": "Multi-agent knowledge graph traversal against hallucination — at WU Vienna.",
+    "de": "Wie gut kann ein Sprachmodell seine Antworten mit Fakten aus Wikidata belegen?"
+  },
+  "title": {
+    "en": "Title",
+    "de": "Titel"
+  },
+  "completed_grade_excellent": {
+    "en": "Completed · 2026 · Grade: Excellent (1)",
+    "de": "Abgeschlossen · 2026 · Sehr gut (1)"
+  },
+  "abstract": {
+    "en": "Abstract",
+    "de": "Zusammenfassung"
+  },
+  "large_language_models_produce_fluent": {
+    "en": "Large language models produce fluent answers that nothing supports — hallucination. This thesis asks whether an open-weight model that walks a knowledge graph with several parallel agents answers more faithfully to its evidence than three text-based approaches: one-shot prompting, two-step retrieval-augmented generation (RAG) and agentic RAG. The system splits the question into clauses, finds an entry entity for each in a vector index over the graph, lets parallel sub-agents walk outward from those entries, consulting the language model only every few hops, and answers from the best sub-agent’s subgraph. Its premise is that of the Wikipedia game: the entry need not be exact, because the walk will pick up the trail.",
+    "de": "Sprachmodelle können sehr überzeugend klingen, auch wenn Belege für ihre Aussagen fehlen. Für meine Bachelorarbeit habe ich untersucht, ob mehrere KI-Agenten gemeinsam bessere Belege finden. Dazu zerlegt das System eine Frage in Teilfragen und sucht für jede einen passenden Einstieg in den Wissensgraphen von Wikidata. Von dort aus folgen die Agenten parallel den Verbindungen im Graphen. Nur alle paar Schritte ziehen sie ein Sprachmodell mit offenen Gewichten hinzu. Der vielversprechendste Teilgraph dient als Grundlage für die Antwort."
+  },
+  "the_evaluation_has_two_phases": {
+    "en": "The evaluation has two phases on Wikidata: a medical subgraph against an external benchmark, then a skeleton of the complete graph against question sets it answers by construction, once with an entry index that contains the answer entities and once with the system’s own.",
+    "de": "Die Idee ähnelt dem Wikipedia-Spiel. Wer auf einem passenden Artikel landet, findet über die Links oft zum gesuchten Thema. Aber wie nah muss der Einstieg am Ziel liegen? Zuerst habe ich einen medizinischen Ausschnitt aus Wikidata mit einem externen Fragensatz untersucht. Danach habe ich aus einer vereinfachten Fassung des gesamten Graphen Fragen abgeleitet. In einem Kontrollversuch waren die gesuchten Einträge im Suchindex enthalten. Im zweiten Durchgang musste das System mit seinem eigenen Index auskommen."
+  },
+  "the_intended_outcome_more_faithful": {
+    "en": "The intended outcome — more faithful at comparable accuracy and lower cost — is not reached. The first phase separates the graph system from nothing. In the second, a single-agent walk given a correct entry is more accurate than one-shot prompting and agentic RAG and about as faithful as the text baselines; with the system’s own index neither graph arm beats the ungrounded baseline, because most walks return no fact. The graph does not mislead; it is absent. The walk picks up the trail only when it starts beside it, and the multi-agent layer adds no significant accuracy at many times the cost.",
+    "de": "Im ersten Versuch gab es keine klaren Unterschiede zwischen den Verfahren. Im zweiten beantwortete ein einzelner Agent bei richtigem Einstieg mehr Fragen korrekt als das Sprachmodell bei direkter Abfrage oder mit agentischem RAG. Die Antworten waren ähnlich gut belegt wie bei den textbasierten Verfahren. Mit dem eigenen Index fanden die Agenten jedoch meist keine verwertbaren Fakten. Damit schnitt keine der beiden Graphvarianten besser ab als die direkte Abfrage. Mehrere Agenten verursachten ein Vielfaches der Kosten, ohne die Genauigkeit statistisch signifikant zu verbessern."
+  },
+  "the_contribution_is_a_located": {
+    "en": "The contribution is a located bottleneck — entity linking against a whole-graph index — and its repair: looking the question’s names up in the graph’s own label table, which lifts the single walk close to the diagnostic ceiling at fewer model calls. The result vindicates the traversal, not the system built around it.",
+    "de": "Entscheidend war, ob das System die Namen aus der Frage den richtigen Einträgen in Wikidata zuordnen konnte. Als ich die Namen direkt in der Namenstabelle des Graphen nachschlug, kam ein einzelner Agent mit weniger Modellaufrufen fast an das Ergebnis des Kontrollversuchs heran."
+  },
+  "research_focus": {
+    "en": "Research Focus",
+    "de": "Was ich untersucht habe"
+  },
+  "hybrid_seeded_traversal_with_parallel": {
+    "en": "Hybrid seeded traversal with parallel sub-agents",
+    "de": "Suche im Wissensgraphen mit einem oder mehreren Agenten"
+  },
+  "accuracy_and_faithfulness_scored_separately": {
+    "en": "Accuracy and faithfulness scored separately",
+    "de": "Fachliche Richtigkeit und Belegtreue der Antworten"
+  },
+  "entity_linking_as_the_located": {
+    "en": "Entity linking as the located bottleneck",
+    "de": "Zuordnung von Namen zu Einträgen in Wikidata"
+  },
+  "compared_against_one_shot_prompting": {
+    "en": "Compared against one-shot prompting, two-step RAG and agentic RAG",
+    "de": "Vergleich mit direkter Abfrage, zweistufigem RAG und agentischem RAG"
+  },
+  "technologies_methods": {
+    "en": "Technologies & Methods",
+    "de": "Technologien und Methoden"
+  },
+  "ollama_vllm_open_weight_llms": {
+    "en": "Ollama · vllm · open-weight LLMs",
+    "de": "Ollama · vllm · Sprachmodelle mit offenen Gewichten"
+  },
+  "vienna_university_of_economics_and": {
+    "en": "Vienna University of Economics and Business (WU) · Institute for Data, Process and Knowledge Management · BSc Business Informatics · Specialization: Data Science",
+    "de": "Wirtschaftsuniversität Wien · Institut für Data, Process and Knowledge Management · BSc Wirtschaftsinformatik · Spezialisierung Data Science"
+  },
+  "work": {
+    "en": "Work.",
+    "de": "Mein beruflicher Weg"
+  },
+  "today": {
+    "en": "11/2026 – today",
+    "de": "11/2026 – heute"
+  },
+  "sap_s_hana_logistics_mm": {
+    "en": "SAP S/4HANA logistics (MM, PP): reproducing and resolving user-reported issues, translating requirements into technical specifications, coordinating solutions with users and developers.",
+    "de": "In der SAP-Logistik (S/4HANA, MM und PP) habe ich gemeldete Fehler nachvollzogen und behoben. Gemeinsam mit den Anwendern und dem Entwicklungsteam habe ich Lösungen abgestimmt und die technischen Anforderungen ausgearbeitet."
+  },
+  "education": {
+    "en": "Education",
+    "de": "Ausbildung"
+  },
+  "background": {
+    "en": "Background.",
+    "de": "Schule und Studium"
+  },
+  "today_alt": {
+    "en": "2026 – today",
+    "de": "2026 – heute"
+  },
+  "vienna_university_of_economics_and_alt": {
+    "en": "Vienna University of Economics and Business (WU)",
+    "de": "Wirtschaftsuniversität Wien (WU)"
+  },
+  "currently_enrolled": {
+    "en": "Currently enrolled.",
+    "de": "Derzeit im Masterstudium"
+  },
+  "bachelor_of_science_business_informatics": {
+    "en": "Bachelor of Science · Business Informatics",
+    "de": "Bachelor of Science · Wirtschaftsinformatik"
+  },
+  "specializations_data_science_production_management": {
+    "en": "Specializations: Data Science & Production Management.",
+    "de": "Schwerpunkte Data Science und Produktionsmanagement"
+  },
+  "completed": {
+    "en": "Completed",
+    "de": "Abgeschlossen"
+  },
+  "engineering_diploma_electronics_technical_informatics": {
+    "en": "Engineering Diploma · Electronics & Technical Informatics",
+    "de": "Diplom · Elektronik und Technische Informatik"
+  },
+  "electronics_pcb_design_embedded_systems": {
+    "en": "Electronics, PCB design, embedded systems and technical informatics.",
+    "de": "Elektronik, Leiterplattenentwurf, eingebettete Systeme und technische Informatik."
+  },
+  "graduated_with_distinction": {
+    "en": "Graduated with Distinction",
+    "de": "Mit Auszeichnung abgeschlossen"
+  },
+  "skills_stack": {
+    "en": "Skills & Stack",
+    "de": "Kenntnisse"
+  },
+  "technical_profile": {
+    "en": "Technical Profile.",
+    "de": "Womit ich arbeite"
+  },
+  "technologies_and_domains_i_work": {
+    "en": "Technologies and domains I work with across enterprise, AI and infrastructure contexts.",
+    "de": "Diese Werkzeuge und Technologien verwende ich bei der Softwareentwicklung, in KI-Projekten und beim Betrieb meiner eigenen Infrastruktur."
+  },
+  "ai_llm": {
+    "en": "AI & LLM",
+    "de": "KI und Sprachmodelle"
+  },
+  "programming": {
+    "en": "Programming",
+    "de": "Programmierung"
+  },
+  "automation_infrastructure": {
+    "en": "Automation & Infrastructure",
+    "de": "Automatisierung und Infrastruktur"
+  },
+  "enterprise_sap": {
+    "en": "Enterprise & SAP",
+    "de": "Unternehmenssoftware und SAP"
+  },
+  "networks_hardware": {
+    "en": "Networks & Hardware",
+    "de": "Netzwerke und Hardware"
+  },
+  "telecommunications": {
+    "en": "Telecommunications",
+    "de": "Telekommunikation"
+  },
+  "pcb_design": {
+    "en": "PCB Design",
+    "de": "Leiterplattenentwurf"
+  },
+  "embedded_systems": {
+    "en": "Embedded Systems",
+    "de": "Eingebettete Systeme"
+  },
+  "contact_links": {
+    "en": "Contact & Links",
+    "de": "Kontakt und Links"
+  },
+  "get_in_touch": {
+    "en": "Get in touch.",
+    "de": "Schreib mir gerne"
+  },
+  "for_academic_exchange_technical_discussions": {
+    "en": "For academic exchange, technical discussions or project-related questions, feel free to reach out via LinkedIn, GitHub or Bluesky. I am also reachable by email.",
+    "de": "Du beschäftigst dich mit ähnlichen Fragen oder möchtest mehr über eines meiner Projekte wissen? Am besten erreichst du mich per E-Mail, auf LinkedIn, GitHub oder Bluesky."
+  },
+  "impressum": {
+    "en": "Legal notice",
+    "de": "Impressum"
+  },
+  "datenschutz": {
+    "en": "Privacy",
+    "de": "Datenschutz"
+  },
+  "last_updated": {
+    "en": "Last updated 2026-12-28",
+    "de": "Zuletzt aktualisiert am 28.12.2026"
+  },
+  "personal_open_source": {
+    "en": "Personal · Open Source",
+    "de": "Privat · Open Source"
+  },
+  "skill_catalog_alt": {
+    "en": "Terminal installing a skill from the catalog with /plugin marketplace add dbuchber/skills",
+    "de": "Terminal, das mit /plugin marketplace add dbuchber/skills einen Skill aus dem Katalog installiert"
+  },
+  "skill_catalog_lead": {
+    "en": "A public catalog of Claude Code skills for the equipment I actually run: UniFi gateways, AVM FRITZ!Box routers, Cisco Small Business switches and Technische Alternative heating controllers. Each skill lets an assistant read and change a live device through its own API, with recipes that record which firmware they were verified against.",
+    "de": "Ein öffentlicher Katalog von Claude-Code-Skills für die Geräte, die ich selbst betreibe: UniFi-Gateways, FRITZ!Box-Router, Cisco-Small-Business-Switches und Heizungsregler von Technische Alternative. Mit jedem Skill liest und ändert ein Assistent ein laufendes Gerät über dessen eigene Schnittstelle; jedes Rezept hält fest, mit welcher Firmware es geprüft wurde."
+  },
+  "skill_catalog_question": {
+    "en": "How do you publish the tooling you use on your own infrastructure without publishing the infrastructure — addresses, names, credentials — along with it?",
+    "de": "Wie veröffentlicht man die Werkzeuge für die eigene Infrastruktur, ohne die Infrastruktur selbst mitzuveröffentlichen – Adressen, Namen, Zugangsdaten?"
+  },
+  "skill_catalog_methods": {
+    "en": "One repository per domain, bundled by a catalog that Claude Code installs as a plugin marketplace. The skills ship generic; everything specific to a site lives in a local configuration file the skill looks up at run time, never in the repository. Before every push a release check scans the tree for private addresses and for a private list of names, and shell tests cover the lookup order under both bash and zsh.",
+    "de": "Ein Repository je Fachgebiet, zusammengefasst in einem Katalog, den Claude Code als Plugin-Marketplace installiert. Die Skills sind allgemein gehalten; alles, was zu einem Standort gehört, steht in einer lokalen Konfigurationsdatei, die der Skill zur Laufzeit sucht, und nie im Repository. Vor jedem Push durchsucht eine Freigabeprüfung den Stand nach privaten Adressen und nach einer privaten Namensliste; Shell-Tests prüfen die Suchreihenfolge unter bash und zsh."
+  },
+  "skill_catalog_outcome": {
+    "en": "Five skills in two public repositories, installable with a single command and in daily use on my own network and heating system.",
+    "de": "Fünf Skills in zwei öffentlichen Repositories, mit einem Befehl installierbar und täglich im Einsatz an meinem eigenen Netz und meiner Heizung."
+  },
+  "networking": {
+    "en": "Networking",
+    "de": "Netzwerk"
+  },
+  "view_on_github": {
+    "en": "View on GitHub →",
+    "de": "Auf GitHub ansehen →"
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.3" fill="#c6d9eb"/></pattern>
+    <linearGradient id="wash"><stop stop-color="#eaf3ff"/><stop offset="1" stop-color="#e1f6f2"/></linearGradient>
+  </defs>
+  <rect width="900" height="300" fill="url(#wash)"/>
+  <rect width="900" height="300" fill="url(#grid)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#508ace" opacity=".55" stroke-width="2">
+      <path d="M-5 150 Q25 15 55 150 T115 150 T175 150 T235 150"/>
+      <path d="M665 150 q30 -135 60 0 t60 0 t60 0 t60 0" stroke="#00958e"/>
+    </g>
+    <circle cx="339" cy="150" r="99" fill="#fff" stroke="#c1d9fa" stroke-width="2"/>
+    <circle cx="561" cy="150" r="99" fill="#fff" stroke="#afdeda" stroke-width="2"/>
+    <g stroke="#165eac" stroke-width="5">
+      <path d="M269 117v66 M269 150h16l8 -21 14 42 14 -42 14 42 14 -42 8 21h10"/>
+      <rect x="367" y="126" width="40" height="48" rx="6" fill="#cde4ff"/>
+      <path d="M263 184h151" stroke-width="2"/>
+      <path d="M440 143h20l-5 -5m5 19h-20l5 5" stroke="#486682" stroke-width="3"/>
+    </g>
+    <g stroke="#007d78" stroke-width="5">
+      <path d="M553 190h-49v-77h17a10 10 0 0 1 20 0 10 10 0 0 1 20 0 10 10 0 0 1 20 0 10 10 0 0 1 20 0h17v77h-49 M553 169v42 M569 169v42"/>
+    </g>
+  </g>
+</svg>

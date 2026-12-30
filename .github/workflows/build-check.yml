@@ -1,0 +1,35 @@
+# Build the site with the same builder GitHub Pages uses, without deploying it.
+# Runs in the private staging repo for every branch, so drafts are checked before release.
+name: build-check
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Site metadata as on the live site; the private staging repo has no Pages.
+      PAGES_REPO_NWO: dbuchber/dbuchber
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check that the expected pages exist and German pages are gone
+        run: |
+          set -e
+          for f in index.html blog/index.html notes/index.html research/hsa/index.html legal.html privacy.html impressum.html datenschutz.html images/skill-catalog.svg; do
+            test -f "_site/$f" || { echo "missing: $f"; exit 1; }
+          done
+          test ! -e _site/de || { echo "German pages still built"; exit 1; }
+          grep -q 'Claude Code Skill Catalog' _site/index.html
+          ! grep -q 'All five variants' _site/research/hsa/index.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          retention-days: 7

@@ -1,0 +1,15 @@
+{% assign entries = site.posts | where: 'lang', page.lang %}
+{% if include.topic %}{% assign entries = entries | where: 'topic', include.topic %}{% endif %}
+{% if include.project %}{% assign entries = entries | where: 'project', include.project %}{% endif %}
+{% for entry in entries %}
+<article class="entry{% if entry.cover %} with-cover{% endif %}">
+  {% if entry.cover %}
+    <a class="thumbnail" href="{{ entry.url }}" tabindex="-1" aria-hidden="true"><img src="{{ entry.cover }}" alt=""></a>
+  {% endif %}
+  <div>
+  <div class="meta">{{ entry.series | escape }} · <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%Y-%m-%d' }}</time></div>
+  <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }} →</a></h2>
+  <p>{{ entry.description | escape }}</p>
+  </div>
+</article>
+{% endfor %}

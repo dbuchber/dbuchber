@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <defs>
+    <linearGradient id="wash"><stop stop-color="#f2eeff"/><stop offset="1" stop-color="#e6eefb"/></linearGradient>
+    <path id="speaker" d="M-22 -8h10l15 -12v40l-15 -12h-10z"/>
+    <path id="wave" d="M0 -8v16m13 -29v42m13 -29v16m13 -44v72m13 -88v104m13 -78v52m13 -42v32m13 -58v84m13 -102v120m13 -86v52m13 -40v28m13 -22v16m13 -36v56m13 -46v36m13 -24v12"/>
+  </defs>
+  <rect width="900" height="300" fill="url(#wash)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4">
+    <g stroke="#bfc6ee"><use href="#wave" x="30" y="150"/><use href="#wave" x="690" y="150"/></g>
+    <path d="M356 150h94q22 0 22 -22v-28q0 -22 22 -22h55" stroke="#575ccb"/>
+    <path d="M450 150q22 0 22 22v28q0 22 22 22h55" stroke="#8995af" stroke-dasharray="6 10"/>
+    <circle cx="450" cy="150" r="9" stroke="#585fc3" fill="#fff"/>
+    <circle cx="315" cy="150" r="72" stroke="#d6cff6" fill="white"/>
+    <path d="M281 174q10 -10 10 -30a24 24 0 0 1 48 0q0 20 10 30z M307 184q8 11 16 0M315 120v-7" stroke="#5147bc" fill="#dedbff" stroke-width="5"/>
+    <g transform="translate(594 78)" stroke="#225cae">
+      <circle r="53" fill="#fff" stroke="#cbdafb"/>
+      <use href="#speaker" fill="#cfe4ff"/>
+      <path d="M13 -10q9 10 0 20M21 -18q16 18 0 36"/>
+    </g>
+    <g transform="translate(594 222)" stroke="#75829c">
+      <circle r="53" fill="#f8faff" stroke="#dce2f2"/>
+      <use href="#speaker"/>
+      <path d="M13 -7l14 14m0 -14l-14 14"/>
+    </g>
+  </g>
+</svg>

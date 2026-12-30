@@ -1,0 +1,11 @@
+{% assign german = false %}{% if page.lang == 'de' %}{% assign german = true %}{% endif %}
+<fieldset aria-label="{% if german %}Analogie wählen{% else %}Choose an analogy{% endif %}">
+  <input type="radio" name="analogy" id="series" checked><label for="series">{% if german %}Kraft ↔ Spannung{% else %}Force ↔ voltage{% endif %}</label>
+  <input type="radio" name="analogy" id="parallel"><label for="parallel">{% if german %}Kraft ↔ Strom{% else %}Force ↔ current{% endif %}</label>
+  <div class="case series"><b>L q″ + R q′ + q/C = U</b>
+    {% if german %}In der Reihenschaltung übernimmt die Ladung q die Rolle der Auslenkung x. An der Stelle von k x steht nun q/C. Der Kehrwert der Kapazität (1/C) entspricht also der Federsteifigkeit k. Hier ist der Kondensator das gesuchte Bauteil.
+    {% else %}In the series circuit, charge q takes the place of displacement. The capacitor contributes q/C, so stiffness k corresponds to inverse capacitance 1/C.{% endif %}</div>
+  <div class="case parallel"><b>C λ″ + λ′/R + λ/L = I</b>
+    {% if german %}In der Parallelschaltung übernimmt die Flussverkettung λ die Rolle der Auslenkung x. An der Stelle von k x steht nun λ/L. Der Kehrwert der Induktivität (1/L) entspricht also der Federsteifigkeit k. Diesmal ist die Spule das gesuchte Bauteil.
+    {% else %}In the parallel circuit, flux linkage λ takes the place of displacement. The inductor contributes λ/L, so stiffness k corresponds to inverse inductance 1/L.{% endif %}</div>
+</fieldset>

@@ -28,6 +28,7 @@
 - ⚖️ **Legal AI Engineer @ Freshfields Lab:** building AI systems for legal work
 - 🧩 **Previously SAP Consulting (INFORMATICS):** Materials Management (MM) & Production Planning (PP)
 - 🏠 **HomeAssistant + Selfhosting:** automations, Docker services, networking experiments
+- 🧰 **[Claude Code Skill Catalog](https://github.com/dbuchber/skills):** skills for UniFi, FRITZ!Box, Cisco switches and Technische Alternative heating controllers
 - 🤖 **Local LLMs:** running models locally, testing workflows and tooling
 - 📚 Learning: graph databases / SPARQL / (Graph)RAG / evaluation / data engineering
 
